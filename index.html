@@ -22,8 +22,8 @@
     <form id="questionnaire" autocomplete="on" novalidate>
       <div id="sections"></div>
       <div class="submit-card">
-        <div><h2>Ready to finish?</h2><p>Your answers will be saved to the counselling centre’s Google Sheet when connected. Download a Word or PDF copy for your records.</p></div>
-        <div class="submit-actions"><button class="button button-secondary" type="button" id="download-word"><span>↓</span> Download Word copy</button><button class="button button-secondary" type="button" id="download-pdf"><span>↓</span> Download PDF</button><button class="button button-primary" type="submit" id="submit-form">Submit questionnaire <span>→</span></button></div>
+        <div><h2>Ready to finish?</h2><p>Download a Word or PDF copy, or share the completed PDF using WhatsApp. WhatsApp will let you choose who receives it.</p></div>
+        <div class="submit-actions"><button class="button button-secondary" type="button" id="download-word"><span>↓</span> Download Word copy</button><button class="button button-secondary" type="button" id="download-pdf"><span>↓</span> Download PDF</button><button class="button button-primary" type="button" id="send-whatsapp"><span>↗</span> Send PDF on WhatsApp</button><button class="button button-primary" type="submit" id="submit-form" hidden>Submit questionnaire <span>→</span></button></div>
         <p id="form-status" class="form-status" aria-live="polite"></p>
       </div>
     </form>
@@ -32,6 +32,6 @@
   <script src="config.js"></script>
   <script src="vendor/jszip.min.js"></script>
   <script src="vendor/pdf-lib.min.js"></script>
-  <script src="app.js?v=docx-template-11"></script>
+  <script src="app.js?v=whatsapp-share-12"></script>
 </body>
 </html>
