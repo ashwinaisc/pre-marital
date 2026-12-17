@@ -1,0 +1,10 @@
+# Keep completed questionnaire exports with personal answers out of version control.
+Premarital-JJCC-Readable*.docx
+Premarital-JJCC-Assessment-Questionnaire*.docx
+*.pdf
+
+# Local document formatting helper uses a filled source file from Downloads.
+format_questionnaire.py
+
+# Temporary review renders.
+docx-review-source/

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f3ed" />
+  <title>Premarital Assessment Questionnaire | JJCC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">J</span><span>JEEVAN JYOTHI <small>COUNSELLING CENTRE</small></span></a><span class="secure-note"><i></i> Private questionnaire</span></header>
+  <main id="top">
+    <section class="intro">
+      <div class="eyebrow">PRE-MARITAL COUNSELLING</div>
+      <h1>Premarital Assessment<br>Questionnaire</h1>
+      <p>Please take your time and answer each question honestly. Your responses help guide a thoughtful conversation.</p>
+      <div class="progress-wrap"><div class="progress-label"><span id="progress-text">0 of 8 sections started</span><span id="progress-percent">0%</span></div><div class="progress-track"><div id="progress-bar"></div></div></div>
+    </section>
+    <form id="questionnaire" autocomplete="on" novalidate>
+      <div id="sections"></div>
+      <div class="submit-card">
+        <div><h2>Ready to finish?</h2><p>Your answers will be saved to the counselling centre’s Google Sheet when connected. Download a Word or PDF copy for your records.</p></div>
+        <div class="submit-actions"><button class="button button-secondary" type="button" id="download-word"><span>↓</span> Download Word copy</button><button class="button button-secondary" type="button" id="download-pdf"><span>↓</span> Download PDF</button><button class="button button-primary" type="submit" id="submit-form">Submit questionnaire <span>→</span></button></div>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </div>
+    </form>
+    <footer>Jeevan Jyothi Counselling Centre <span>·</span> Premarital Assessment Questionnaire</footer>
+  </main>
+  <script src="config.js"></script>
+  <script src="vendor/jszip.min.js"></script>
+  <script src="vendor/pdf-lib.min.js"></script>
+  <script src="app.js?v=docx-template-11"></script>
+</body>
+</html>
